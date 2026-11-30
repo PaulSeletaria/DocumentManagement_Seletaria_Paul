@@ -1,0 +1,15 @@
+# Visual Studio and IDE state
+.vs/
+.idea/
+*.user
+*.suo
+
+# .NET build output
+**/bin/
+**/obj/
+TestResults/
+
+# Local uploaded files and secrets
+DocumentManagement.Api/Storage/
+.env
+.env.*
